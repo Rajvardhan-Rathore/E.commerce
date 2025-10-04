@@ -1,0 +1,27 @@
+Ecommerce Online Shopping Website 
+Management System Project
+E-commerce (electronic complex) is process of doing business through computer networks. the primary of doing business through computer networks .
+the primary goal of an ecommerce site is to sell goods and services online.
+Online shopping is a form of electronic shopping store where the buyer is directly online to the sellers computer usually via the internet.seller can add product at portal
+
+
+NUMBER OF MODULES OF ECCOMMERCE WEBSITE MANAGEMNET SYSTEM:-
+
+the project is divided into 11 modules:
+
+1 Registration Module customer & vendor
+2 Products Browse Module
+3 Products Search Module
+4 Shopping Cart Module
+5 Shipping & Billing Module
+6 Payment Module
+7 Admin User Management Module
+8 Admin Catalogue Management Module
+9 Admin order Management Module
+10 Product Category Management Module
+11 State and City Management Module
+
+Entities of Project:-
+1 admin
+2 customer
+3 vendor
